@@ -1,7 +1,7 @@
 
 # AI Training Week 1
 
-This repository contains my Week 1 AI training assignments.
+This repository contains Git and data science projects.
 
 ## Topics
 - Git and GitHub
